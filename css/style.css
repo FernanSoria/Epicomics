@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+
+    
+}
+
+.logo img {
+    height: 10rem;
+    width: auto;
+    display: block; 
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+.nav ul {
+    margin-top: 2rem;
+    display: flex;
+    text-align: center;
+    justify-content: space-evenly;
+    list-style-type: none;
+
+    
+
+}
+.nav ul li a {
+    display: inline-block; /* Importante para que el clip-path funcione correctamente */
+  padding: 15px 25px;
+  
+  color: white;
+  text-decoration: none;
+  font-family: sans-serif;
+
+    list-style-type: none;
+    color: #face7e;
+    text-decoration: none;
+
+        /* Transición para un efecto suave */
+  transition: clip-path 0.4s ease, background-color 0.4s ease;
+  
+  /* Forma inicial: un rectángulo */
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+
+}
+
+.nav ul a:hover {
+    background: linear-gradient(135deg, #face7e 60%, #ffc837 100%);
+    color: #bd5b00;
+    cursor: pointer;
+    /* Efecto de estallido tipo cómic */
+    /* Estallido clásico de cómic con picos irregulares */
+    clip-path: polygon(
+      50% 0%, 58% 12%, 70% 4%, 76% 18%,
+      92% 8%, 88% 26%, 100% 32%, 90% 44%,
+      100% 50%, 90% 56%, 98% 70%, 84% 72%,
+      88% 92%, 72% 84%, 68% 100%, 60% 88%,
+      50% 100%, 40% 88%, 32% 100%, 28% 84%,
+      12% 92%, 16% 72%, 2% 70%, 10% 56%,
+      0% 50%, 10% 44%, 0% 32%, 12% 26%,
+      8% 8%, 24% 18%, 30% 4%, 42% 12%
+    );
+    box-shadow: 0 0 20px 5px #ffb347, 0 0 40px 10px #ff8008;
+    transform: scale(1.08) rotate(-2deg);
+}
+
+ /* Seccion de comics */
+h2 {
+    margin-top: 4rem;
+    color: #ffb347;
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+.parent {
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4rem;
+    padding: 20px;
+    padding-left: 75px;
+   
+}
+
+.parent img {
+    height: 25rem;
+    width: auto;
+}
+
+.parent img:hover {
+    transform: scale(1.08);
+    transition: transform 0.3s cubic-bezier(.4,2,.6,1);
+    cursor: pointer;
+}
+
+/*DESTACADOS*/
+
+.destacados {
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 14px;
+    padding-left: 45px;
+}
+
+.destacados img {
+    height: 20rem;
+    width: auto;
+}
+    
+.div4 {
+    grid-row: span 4 / span 4;
+}
+
+.div5 {
+    grid-row: span 4 / span 4;
+}
+
+.div6 {
+    grid-row: span 4 / span 4;
+}
+
+.div7 {
+    grid-row: span 4 / span 4;
+}
+
+.div8 {
+    grid-row: span 4 / span 4;
+}
+        
+
+/* Fin Seccion de comics */
+
+
+
+/* Footer */
+footer {
+    background-color: #ffb347;
+    color: #face7e;
+}
